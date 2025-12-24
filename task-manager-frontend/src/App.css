@@ -1,0 +1,191 @@
+.App {
+  text-align: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 60px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+.main-content {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  max-width: 100%;
+  margin: 0 auto;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.left { 
+  flex: 0 0 420px;
+  overflow-y: auto;
+}
+
+.right { 
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.right h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  flex-shrink: 0;
+}
+
+.task-form { 
+  text-align: left; 
+  max-width: 420px; 
+}
+
+.task-form input, 
+.task-form textarea, 
+.task-form select { 
+  width: 100%; 
+  padding: 6px; 
+  margin: 2px 0 8px 0; 
+  box-sizing: border-box;
+}
+
+.task-form label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.task-form fieldset {
+  margin: 8px 0;
+  padding: 8px;
+}
+
+.task-card { 
+  border: 1px solid #ddd; 
+  padding: 12px; 
+  margin-bottom: 10px; 
+  text-align: left;
+  border-radius: 4px;
+  background: #fafafa;
+}
+
+.task-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.task-card-title {
+  flex: 1;
+  margin: 0;
+}
+
+.task-card-buttons {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.task-card-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+  font-size: 0.9rem;
+}
+
+.task-card-body p {
+  margin: 0;
+  padding: 4px 0;
+}
+
+.task-card-body p:first-child {
+  grid-column: 1 / -1;
+}
+
+.task-list {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 8px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  align-content: start;
+}
+
+.error { 
+  color: #b00020; 
+  font-size: 12px; 
+  margin-top: 2px;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  height: 32px;
+  line-height: 1;
+}
+
+button:hover {
+  background: #f0f0f0;
+}
+
+button[type="submit"] {
+  background: #4CAF50;
+  color: white;
+  border-color: #4CAF50;
+}
+
+button[type="submit"]:hover {
+  background: #45a049;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
